@@ -15,8 +15,8 @@ This project looks into posts covering the covid-19 pandemic on twitter. The dat
 
 `#코로나바이러스` (Korean for "coronavirus") was used almost entirely in Korean, from South Korea.
 
-![#코로나바이러스 by language](img/reduced.lang_코로나바이러스.png)
-![#코로나바이러스 by country](img/reduced.country_코로나바이러스.png)
+![#코로나바이러스 by language](img/reduced.lang_korean.png)
+![#코로나바이러스 by country](img/reduced.country_korean.png)
 
 Hashtag use spiked in mid-March 2020, when the pandemic was declared. After that, `#covid19` became the most-used hashtag.
 
