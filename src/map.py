@@ -1,5 +1,6 @@
 import zipfile, json, sys
 import itertools
+import os
 from collections import Counter
 from collections import defaultdict
 
@@ -10,7 +11,9 @@ parser.add_argument("--numdp", type=int)
 args = parser.parse_args()
 
 # load from file
-hashtags = ['parola', 'para']
+with open('./hashtags') as f:
+    hashtags = [line.strip() for line in f if line.strip()]
+
 lang_counter = defaultdict(lambda: Counter())
 
 print(f"args.filename={args.filename}")
@@ -20,16 +23,14 @@ with zipfile.ZipFile(args.filename) as z:
         print('name=', name)
         with z.open(name) as f:
             for i, line in itertools.islice(enumerate(f), args.numdp):
-                print(f"i={i}")
+                #print(f"i={i}")
                 data = json.loads(line)
-                text = data['text']
+                text = data['text'].lower()
                 #print(f"text={text}")
                 lang = data['lang']
-                counter = lang_counter[lang]
                 for hashtag in hashtags:
                     if hashtag in text:
-                        counter[hashtag] += 1
+                       lang_counter[hashtag][lang] += 1
 
-
-# need two counters, one for languaes and one for countries
-print(f"lang_counter={lang_counter}")
+with open(os.path.basename(args.filename) + ".json", "w") as out:
+    json.dump({tag: dict(c) for tag, c in lang_counter.items()}, out)
