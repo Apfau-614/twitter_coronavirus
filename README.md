@@ -1,4 +1,4 @@
-# Coronavirus Twitter Analysis
+# Coronavirus Twitter Hashtag Analysis
 
 This is an analysis of all (~1.3 billion) geotagged tweets from 2020, tracking coronavirus-related hashtags by language, country, and day.
 
