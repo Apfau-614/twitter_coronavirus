@@ -18,6 +18,6 @@ This project looks into posts covering the covid-19 pandemic on twitter. The dat
 ![#코로나바이러스 by language](img/reduced.lang_korean.png)
 ![#코로나바이러스 by country](img/reduced.country_korean.png)
 
-Hashtag use spiked in mid-March 2020, when the pandemic was declared. After that, `#covid19` became the most-used hashtag.
+Hashtag use spiked from March to April 2020, when the pandemic was declared and stay at home orders began in many US states. Usage of these hashtags dropped, correlating with the lifting of California stay at home orders in June of 2020. One thing to point out is that the Korean hashtag usage stayed low and stable, with no spiking.
 
 ![Hashtag use over 2020](img/alternative_reduce.png)
