@@ -8,6 +8,7 @@ import argparse
 parser = argparse.ArgumentParser()
 parser.add_argument("filename")
 parser.add_argument("--numdp", type=int)
+parser.add_argument("--output_folder", default="outputs")
 args = parser.parse_args()
 
 # load from file
